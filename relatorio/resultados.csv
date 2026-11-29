@@ -1,0 +1,4 @@
+cenario,media_ms,mediana_ms,min_ms,max_ms
+TCP (nova conexao por requisicao),0.3747,0.2468,0.2029,4.0093
+TCP (conexao reutilizada),0.0520,0.0490,0.0466,0.1281
+UDP,0.0461,0.0370,0.0343,0.1877
